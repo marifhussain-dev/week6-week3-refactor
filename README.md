@@ -1,13 +1,38 @@
-# Week 6 – Refactored Number Analyzer
+# Refactored Number Analyzer (Python CLI Tool)
 
-A refactor of my Week 3 Number Analyzer into a cleaner project structure with:
+## TL;DR
+- CLI-based number analysis tool
+- Uses argparse for input/output control
+- Logging instead of print statements
+- Refactored into clean, modular structure
 
-- CLI arguments using argparse (--in, --out, --quiet)
-- Logging (INFO/ERROR) instead of print statements
-- Clear separation of control (main.py) and logic (utils.py)
+## What this project does
+Brief 2â€“3 lines:
+- Reads numbers from an input file
+- Performs analysis (count, sum, average, etc.)
+- Writes results to an output file
 
-## Run
+## Why I built this
+Explain in 2 lines:
+- Original script was monolithic and hard to maintain
+- Goal was to practice refactoring, CLI design, and logging
 
-py main.py --in data.txt --out summary.txt
-py main.py --quiet
-py main.py --in nope.txt
+## Key features
+- Command-line arguments (--in, --out, --quiet)
+- Logging with INFO and ERROR levels
+- Separation of control (main.py) and logic (utils.py)
+- Defensive handling of missing or invalid input files
+
+## How to run
+Example:
+python main.py --in data.txt --out summary.txt
+python main.py --quiet
+python main.py --in nope.txt
+
+
+
+## What I learned
+- Refactoring messy scripts into maintainable projects
+- Building CLI tools using argparse
+- Replacing print debugging with logging
+- Structuring real-world Python projects
